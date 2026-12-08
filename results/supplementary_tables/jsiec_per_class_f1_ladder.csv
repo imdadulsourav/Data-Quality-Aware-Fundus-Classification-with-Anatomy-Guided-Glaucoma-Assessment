@@ -1,0 +1,8 @@
+,"ConvNeXt_S (solo, TTA)","EffNetV2_S (solo, TTA)","DenseNet169 (solo, TTA)",ENSEMBLE - Equal soft vote,ENSEMBLE - Logit mean,ENSEMBLE - Meta-stack (logistic),ENSEMBLE - Equal vote + anatomy gate (learned),ENSEMBLE - Equal vote + anatomy mix (fixed 50/50)
+CSC,0.966,0.923,0.815,0.929,0.929,0.846,0.929,0.929
+DR,0.835,0.873,0.883,0.883,0.883,0.857,0.883,0.883
+DiscEdema,0.96,0.96,0.96,1.0,1.0,0.917,1.0,1.0
+Glaucoma,0.468,0.458,0.419,0.511,0.48,0.453,0.558,0.565
+Healthy,0.543,0.667,0.4,0.563,0.507,0.543,0.649,0.64
+Myopia,0.776,0.812,0.962,0.874,0.885,0.88,0.88,0.92
+RP,0.889,0.863,0.978,0.917,0.917,0.955,0.898,0.917

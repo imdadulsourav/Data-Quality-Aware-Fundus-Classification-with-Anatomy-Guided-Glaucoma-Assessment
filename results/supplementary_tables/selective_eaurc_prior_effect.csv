@@ -1,0 +1,41 @@
+corpus,protocol,method,none,BCTS+EM,Delta E-AURC x1000
+Internal test,9-way,"ConvNeXt_S (solo, TTA)",41.36,38.09,-3.27
+Internal test,9-way,"DenseNet169 (solo, TTA)",34.45,36.94,2.49
+Internal test,9-way,ENSEMBLE - Equal soft vote,15.22,14.41,-0.81
+Internal test,9-way,ENSEMBLE - Equal vote + anatomy gate (learned),14.54,15.8,1.26
+Internal test,9-way,ENSEMBLE - Equal vote + anatomy mix (fixed 50/50),15.33,16.44,1.11
+Internal test,9-way,ENSEMBLE - Logit mean,18.49,18.14,-0.35
+Internal test,9-way,ENSEMBLE - Meta-stack (logistic),23.79,23.24,-0.55
+Internal test,9-way,"EffNetV2_S (solo, TTA)",23.18,20.71,-2.47
+JSIEC,closed-set,"ConvNeXt_S (solo, TTA)",131.75,78.78,-52.97
+JSIEC,closed-set,"DenseNet169 (solo, TTA)",58.13,20.64,-37.49
+JSIEC,closed-set,ENSEMBLE - Equal soft vote,56.16,35.87,-20.29
+JSIEC,closed-set,ENSEMBLE - Equal vote + anatomy gate (learned),55.03,39.02,-16.01
+JSIEC,closed-set,ENSEMBLE - Equal vote + anatomy mix (fixed 50/50),41.04,25.7,-15.34
+JSIEC,closed-set,ENSEMBLE - Logit mean,59.98,33.83,-26.15
+JSIEC,closed-set,ENSEMBLE - Meta-stack (logistic),78.41,37.2,-41.21
+JSIEC,closed-set,"EffNetV2_S (solo, TTA)",60.56,54.46,-6.1
+JSIEC,open-set 9-way,"ConvNeXt_S (solo, TTA)",135.04,70.4,-64.64
+JSIEC,open-set 9-way,"DenseNet169 (solo, TTA)",71.97,32.77,-39.2
+JSIEC,open-set 9-way,ENSEMBLE - Equal soft vote,68.36,41.27,-27.09
+JSIEC,open-set 9-way,ENSEMBLE - Equal vote + anatomy gate (learned),70.56,40.85,-29.71
+JSIEC,open-set 9-way,ENSEMBLE - Equal vote + anatomy mix (fixed 50/50),54.01,31.92,-22.09
+JSIEC,open-set 9-way,ENSEMBLE - Logit mean,71.51,40.49,-31.02
+JSIEC,open-set 9-way,ENSEMBLE - Meta-stack (logistic),84.68,47.7,-36.98
+JSIEC,open-set 9-way,"EffNetV2_S (solo, TTA)",73.97,51.56,-22.41
+RFMiD,closed-set,"ConvNeXt_S (solo, TTA)",120.3,105.04,-15.26
+RFMiD,closed-set,"DenseNet169 (solo, TTA)",47.84,53.82,5.98
+RFMiD,closed-set,ENSEMBLE - Equal soft vote,58.02,84.98,26.96
+RFMiD,closed-set,ENSEMBLE - Equal vote + anatomy gate (learned),49.13,67.97,18.84
+RFMiD,closed-set,ENSEMBLE - Equal vote + anatomy mix (fixed 50/50),41.74,45.79,4.05
+RFMiD,closed-set,ENSEMBLE - Logit mean,54.71,80.91,26.2
+RFMiD,closed-set,ENSEMBLE - Meta-stack (logistic),64.79,61.42,-3.37
+RFMiD,closed-set,"EffNetV2_S (solo, TTA)",88.61,166.67,78.06
+RFMiD,open-set 9-way,"ConvNeXt_S (solo, TTA)",202.91,303.44,100.53
+RFMiD,open-set 9-way,"DenseNet169 (solo, TTA)",171.94,184.97,13.03
+RFMiD,open-set 9-way,ENSEMBLE - Equal soft vote,165.53,177.57,12.04
+RFMiD,open-set 9-way,ENSEMBLE - Equal vote + anatomy gate (learned),106.32,85.64,-20.68
+RFMiD,open-set 9-way,ENSEMBLE - Equal vote + anatomy mix (fixed 50/50),114.03,84.37,-29.66
+RFMiD,open-set 9-way,ENSEMBLE - Logit mean,170.15,205.9,35.75
+RFMiD,open-set 9-way,ENSEMBLE - Meta-stack (logistic),144.4,145.75,1.35
+RFMiD,open-set 9-way,"EffNetV2_S (solo, TTA)",212.84,153.34,-59.5

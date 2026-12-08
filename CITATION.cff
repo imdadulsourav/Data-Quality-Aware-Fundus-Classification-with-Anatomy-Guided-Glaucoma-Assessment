@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Data-Quality-Aware Fundus Classification with Anatomy-Guided Glaucoma Assessment and Cross-Dataset Evaluation"
+type: software
+license: MIT
+repository-code: "https://github.com/imdadulsourav/Data-Quality-Aware-Fundus-Classification-with-Anatomy-Guided-Glaucoma-Assessment"
+authors:
+  - family-names: Sourav
+    given-names: Imdadul Haque
+    affiliation: Bangladesh University of Engineering and Technology
+  - family-names: Miti
+    given-names: Marjana Jannat
+    affiliation: Leading University
+  - family-names: Mony
+    given-names: Md. Jehadul Islam
+    affiliation: Leading University
+keywords: [fundus photography, glaucoma, data quality, ensemble learning, optic disc segmentation, external validation]

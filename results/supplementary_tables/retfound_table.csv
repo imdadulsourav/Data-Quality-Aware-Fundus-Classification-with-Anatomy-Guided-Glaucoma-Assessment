@@ -1,0 +1,9 @@
+Method,Internal acc.,Internal macro-F1,RFMiD closed / open acc.,JSIEC closed / open acc.,REFUGE bal. acc.,REFUGE AUC,REFUGE sens. / spec.
+ConvNeXt-S (solo),0.910,0.917,0.684 / 0.578,0.769 / 0.715,0.590,0.747,0.950 / 0.231
+Equal soft vote (ours),0.909,0.909,0.684 / 0.575,0.815 / 0.773,0.606,0.807,0.975 / 0.237
+Vote + fixed 50/50 mix (ours),0.910,0.911,0.809 / 0.638,0.838 / 0.800,0.681,0.885,0.950 / 0.411
+Disc specialist alone,n/a,n/a,n/a,n/a,0.755,0.892,0.912 / 0.597
+RETFound fine-tuned,0.893,0.888,0.587 / 0.481,0.723 / 0.646,0.534,0.816,0.988 / 0.081
+RETFound as 4th expert in vote,0.915,0.913,0.676 / 0.562,0.785 / 0.731,0.577,0.818,0.975 / 0.179
+RETFound + fixed 50/50 mix,0.910,0.897,0.739 / 0.528,0.777 / 0.692,0.624,0.886,0.975 / 0.272
+[extra] 4-expert vote + fixed mix,0.909,0.910,0.812 / 0.635,0.827 / 0.769,0.672,0.885,0.950 / 0.393

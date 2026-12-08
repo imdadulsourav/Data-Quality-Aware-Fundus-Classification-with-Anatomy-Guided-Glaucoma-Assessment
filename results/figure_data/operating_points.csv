@@ -1,0 +1,31 @@
+corpus,method,rule,threshold,n,n_glaucoma,sensitivity,specificity,balanced_acc
+Internal test,Equal vote (baseline),pre-registered P(G) > P(H),0.5,273,149,0.9395973154362416,0.9354838709677419,0.9375405932019918
+Internal test,Equal vote (baseline),internal-validation threshold (90% spec),0.38310006260871887,273,149,0.9463087248322147,0.9193548387096774,0.9328317817709461
+Internal test,Headline: ensemble + disc specialist (50/50),pre-registered P(G) > P(H),0.5,273,149,0.9328859060402684,0.9274193548387096,0.930152630439489
+Internal test,Headline: ensemble + disc specialist (50/50),internal-validation threshold (90% spec),0.3101780414581299,273,149,0.9664429530201343,0.9032258064516129,0.9348343797358736
+Internal test,Disc specialist alone,pre-registered P(G) > P(H),0.5,273,149,0.9261744966442953,0.9032258064516129,0.914700151547954
+Internal test,Disc specialist alone,internal-validation threshold (90% spec),0.5379020571708679,273,149,0.9261744966442953,0.9112903225806451,0.9187324096124703
+REFUGE,Equal vote (baseline),pre-registered P(G) > P(H),0.5,800,80,0.975,0.2375,0.60625
+REFUGE,Equal vote (baseline),internal-validation threshold (90% spec),0.38310006260871887,800,80,0.975,0.17916666666666667,0.5770833333333333
+REFUGE,Headline: ensemble + disc specialist (50/50),pre-registered P(G) > P(H),0.5,800,80,0.95,0.4111111111111111,0.6805555555555556
+REFUGE,Headline: ensemble + disc specialist (50/50),internal-validation threshold (90% spec),0.3101780414581299,800,80,0.975,0.2638888888888889,0.6194444444444445
+REFUGE,Disc specialist alone,pre-registered P(G) > P(H),0.5,800,80,0.9125,0.5972222222222222,0.7548611111111111
+REFUGE,Disc specialist alone,internal-validation threshold (90% spec),0.5379020571708679,800,80,0.9125,0.6263888888888889,0.7694444444444444
+G1020,Equal vote (baseline),pre-registered P(G) > P(H),0.5,1019,296,0.831081081081081,0.15214384508990317,0.4916124630854921
+G1020,Equal vote (baseline),internal-validation threshold (90% spec),0.38310006260871887,1019,296,0.8783783783783784,0.11618257261410789,0.49728047549624316
+G1020,Headline: ensemble + disc specialist (50/50),pre-registered P(G) > P(H),0.5,1019,296,0.6452702702702703,0.3997233748271093,0.5224968225486898
+G1020,Headline: ensemble + disc specialist (50/50),internal-validation threshold (90% spec),0.3101780414581299,1019,296,0.7533783783783784,0.2627939142461964,0.5080861463122874
+G1020,Disc specialist alone,pre-registered P(G) > P(H),0.5,1019,296,0.5540540540540541,0.49930843706777317,0.5266812455609136
+G1020,Disc specialist alone,internal-validation threshold (90% spec),0.5379020571708679,1019,296,0.5304054054054054,0.5159059474412172,0.5231556764233113
+ORIGA,Equal vote (baseline),pre-registered P(G) > P(H),0.5,650,168,0.9702380952380952,0.2053941908713693,0.5878161430547323
+ORIGA,Equal vote (baseline),internal-validation threshold (90% spec),0.38310006260871887,650,168,0.9761904761904762,0.18672199170124482,0.5814562339458604
+ORIGA,Headline: ensemble + disc specialist (50/50),pre-registered P(G) > P(H),0.5,650,168,0.9583333333333334,0.25933609958506226,0.6088347164591978
+ORIGA,Headline: ensemble + disc specialist (50/50),internal-validation threshold (90% spec),0.3101780414581299,650,168,0.9642857142857143,0.18049792531120332,0.5723918197984588
+ORIGA,Disc specialist alone,pre-registered P(G) > P(H),0.5,650,168,0.9166666666666666,0.3153526970954357,0.6160096818810512
+ORIGA,Disc specialist alone,internal-validation threshold (90% spec),0.5379020571708679,650,168,0.9107142857142857,0.3278008298755187,0.6192575577949022
+PAPILA,Equal vote (baseline),pre-registered P(G) > P(H),0.5,420,87,0.9885057471264368,0.12012012012012012,0.5543129336232785
+PAPILA,Equal vote (baseline),internal-validation threshold (90% spec),0.38310006260871887,420,87,1.0,0.09309309309309309,0.5465465465465466
+PAPILA,Headline: ensemble + disc specialist (50/50),pre-registered P(G) > P(H),0.5,420,87,0.8505747126436781,0.2972972972972973,0.5739360049704877
+PAPILA,Headline: ensemble + disc specialist (50/50),internal-validation threshold (90% spec),0.3101780414581299,420,87,0.9195402298850575,0.15915915915915915,0.5393496945221083
+PAPILA,Disc specialist alone,pre-registered P(G) > P(H),0.5,420,87,0.7011494252873564,0.5615615615615616,0.631355493424459
+PAPILA,Disc specialist alone,internal-validation threshold (90% spec),0.5379020571708679,420,87,0.6551724137931034,0.5945945945945946,0.624883504193849
